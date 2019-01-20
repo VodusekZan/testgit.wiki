@@ -9,7 +9,7 @@ Tic-tac-toe (American English), noughts and crosses (British English) or Xs and 
 
 The following example game is won by the first player, X:
 
-![Tic-Tac-Toe](https://en.wikipedia.org/wiki/Tic-tac-toe#/media/File:Tic-tac-toe-game-1.svg)
+![Tic-Tac-Toe](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Tic-tac-toe-game-1.svg/1920px-Tic-tac-toe-game-1.svg.png)
 
 Game of Tic-tac-toe, won by X
 Players soon discover that the best play from both parties leads to a draw. Hence, tic-tac-toe is most often played by young children.
