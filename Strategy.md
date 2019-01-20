@@ -1,4 +1,3 @@
-## Strategy
 A player can play a perfect game of tic-tac-toe (to win or at least, draw) if each time it is his turn to play, he chooses the first available move from the following list, as used in Newell and Simon's 1972 tic-tac-toe program.
 
 * Win: If the player has two in a row, they can place a third to get three in a row.
@@ -10,6 +9,7 @@ Blocking an opponent's fork: If there is only one possible fork for the opponent
 * Empty corner: The player plays in a corner square.
 * Empty side: The player plays in a middle square on any of the 4 sides.
 The first player, who shall be designated "X", has 3 possible positions to mark during the first turn. Superficially, it might seem that there are 9 possible positions, corresponding to the 9 squares in the grid. However, by rotating the board, we will find that in the first turn, every corner mark is strategically equivalent to every other corner mark. The same is true of every edge (side middle) mark. For strategy purposes, there are therefore only three possible first marks: corner, edge, or center. Player X can win or force a draw from any of these starting marks; however, playing the corner gives the opponent the smallest choice of squares which must be played to avoid losing. This might suggest that the corner is the best opening move for X, however another study shows that if the players are not perfect, an opening move in the center is best for X.
-![Tic-Tac-Toe strategy](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Tictactoe-X.svg/800px-Tictactoe-X.svg.png)
+
+![Tic-Tac-Toe-strategy](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Tictactoe-X.svg/330px-Tictactoe-X.svg.png)
 
 The second player, who shall be designated "O", must respond to X's opening mark in such a way as to avoid the forced win. Player O must always respond to a corner opening with a center mark, and to a center opening with a corner mark. An edge opening must be answered either with a center mark, a corner mark next to the X, or an edge mark opposite the X. Any other responses will allow X to force the win. Once the opening is completed, O's task is to follow the above list of priorities in order to force the draw, or else to gain a win if X makes a weak play.
