@@ -1,9 +1,9 @@
 O projektu Tic-Tac-Toe že razmišljam kar nekaj časa. Sedaj sem se lotil  raziskovanja strategije igre tic-tac-toe (Križec-krožec).
 
 Strategijo igre, ki sem jo raziskoval lahko najdete na spodnjih liknih:
-[Link1:](https://github.com/VodusekZan/testgit/wiki/Strategy)
-[Link2](https://github.com/VodusekZan/testgit/wiki/The-Game)
-[Link4](https://github.com/VodusekZan/testgit/wiki/Variations)
+[https://github.com/VodusekZan/testgit/wiki/Strategy](https://github.com/VodusekZan/testgit/wiki/Strategy)
+[https://github.com/VodusekZan/testgit/wiki/The-Game](https://github.com/VodusekZan/testgit/wiki/The-Game)
+[https://github.com/VodusekZan/testgit/wiki/Variations](https://github.com/VodusekZan/testgit/wiki/Variations)
 
 Navodila moje igre, ki jo želim izdelati oz. je že v fazi programiranja:
 
